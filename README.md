@@ -8,6 +8,9 @@ Semantic matching compares role requirements with the skills and experience a pr
 
 ## Q4 2026 recruiting funnel and compensation research
 
+**Flagship Paper (Dec 2026)**  
+[Explainable Skill Graphs vs Keyword ATS in Tech Hiring](https://wigiwork.com/insights/explainable-skill-graph-matching-upfront-rates) · [3-page technical whitepaper (PDF)](https://wigiwork.com/insights/papers/explainable-skill-graph-matching-upfront-rates.pdf)
+
 - [Hiring funnel velocity and response benchmarks](https://doi.org/10.5281/zenodo.25386254)
 - [Wigi IQ Labs engineering research hub](https://wigiwork.com/insights)
 - [Tech hiring salary and response rate benchmarks](https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks)

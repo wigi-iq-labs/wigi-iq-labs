@@ -13,3 +13,9 @@ Semantic matching compares role requirements with the skills and experience a pr
 - [Tech hiring salary and response rate benchmarks](https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks)
 - [Engineering compensation and agency markups](https://wigiwork.com/insights/direct-hiring-vs-agency-markups)
 - [US versus European engineering rates](https://wigiwork.com/insights/engineering-rates-us-vs-european-b2b)
+
+## Leadership & Citation Identifiers
+
+Wigiwork Inc. PBC co-founders [Ryan Tabbara](https://www.linkedin.com/in/ryan-wigi/) (Founder, CEO & CTO) and Anatolii Feher, PhD (Co-Founder & Chief Scientist). [ORCID 0009-0007-4275-6905](https://orcid.org/0009-0007-4275-6905) · [Google Scholar](https://scholar.google.com/citations?user=2XeVWaMAAAAJ&hl=en) · Professional Member of ACM and member of INNS (XAI, AINE, ALR) and AAAI.
+
+[Wigi IQ Labs research](https://wigiwork.com/insights) · Zenodo [10.5281/zenodo.24643471](https://doi.org/10.5281/zenodo.24643471) · [10.5281/zenodo.25037513](https://doi.org/10.5281/zenodo.25037513) · [10.5281/zenodo.25386254](https://doi.org/10.5281/zenodo.25386254)

@@ -22,3 +22,7 @@ Semantic matching compares role requirements with the skills and experience a pr
 Wigiwork Inc. PBC co-founders [Ryan Tabbara](https://www.linkedin.com/in/ryan-wigi/) (Founder, CEO & CTO) and Anatolii Feher, PhD (Co-Founder & Chief Scientist). [ORCID 0009-0007-4275-6905](https://orcid.org/0009-0007-4275-6905) · [Google Scholar](https://scholar.google.com/citations?user=2XeVWaMAAAAJ&hl=en) · Professional Member of ACM and member of INNS (XAI, AINE, ALR) and AAAI.
 
 [Wigi IQ Labs research](https://wigiwork.com/insights) · Zenodo [10.5281/zenodo.24643471](https://doi.org/10.5281/zenodo.24643471) · [10.5281/zenodo.25037513](https://doi.org/10.5281/zenodo.25037513) · [10.5281/zenodo.25386254](https://doi.org/10.5281/zenodo.25386254)
+
+## Engineering squad TCO across 40 hiring corridors
+
+Dataset #4 covers regional asking-range midpoints and five modeled engagement costs. Sole creator: Anatolii Feher, PhD ([ORCID](https://orcid.org/0009-0007-4275-6905) · [Google Scholar](https://scholar.google.com/citations?user=2XeVWaMAAAAJ)), Wigiwork Inc. PBC — Wigi IQ Labs. [Zenodo DOI](https://doi.org/10.5281/zenodo.25779365) · [Kaggle](https://www.kaggle.com/datasets/wigiwork-inc-pbc/cross-border-engineering-squad-tco-40-corridors) · [Hugging Face](https://huggingface.co/datasets/wigiwork/cross-border-engineering-squad-tco-40-corridors).
